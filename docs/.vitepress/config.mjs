@@ -8,7 +8,19 @@ export default defineConfig({
     head: [
         [
             'script',
-            { defer: '', 'data-domain': 'paystack.njoguamos.me.ke', src: 'https://st.artisanelevated.com/js/script.js' }
+            {
+                defer: '',
+                src: 'https://m.njoguamos.me.ke/script.js',
+                'data-website-id': 'f920ae90-c636-4a25-8fbe-07b11264dfd7'
+            }
+        ],
+        [
+            'script',
+            {
+                defer: '',
+                src: 'https://m.njoguamos.me.ke/recorder.js',
+                'data-website-id': 'f920ae90-c636-4a25-8fbe-07b11264dfd7'
+            }
         ],
     ],
     themeConfig: {
